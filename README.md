@@ -37,7 +37,7 @@ src/
 │   └── page.tsx
 └── components/
     ├── CardsFinanceiros.tsx
-    ├── Formulario    Movimentacao.tsx
+    ├── FormularioMovimentacao.tsx
     ├── GraficosFinanceiros.tsx
     └── PainelMovimentacoes.tsx
 ```
