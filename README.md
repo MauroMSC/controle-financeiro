@@ -18,7 +18,7 @@ Aplicação web para acompanhamento e organização de movimentações financeir
 
 - React
 
-- Next.js (App Router)
+- Next.js
 
 - TypeScript
 
@@ -37,7 +37,7 @@ src/
 │   └── page.tsx
 └── components/
     ├── CardsFinanceiros.tsx
-    ├── FormulariosMovimentacao.tsx
+    ├── Formulario    Movimentacao.tsx
     ├── GraficosFinanceiros.tsx
     └── PainelMovimentacoes.tsx
 ```
